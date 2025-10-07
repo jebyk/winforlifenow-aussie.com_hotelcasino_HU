@@ -1,0 +1,38 @@
+# Robots.txt for winforlifenow-aussie.com
+# Generated on 2025-10-07 11:14:03
+# Optimized for maximum SEO performance
+
+User-agent: *
+Disallow: /admin/
+Disallow: /json_settings/
+Disallow: /*.json$
+Disallow: /cgi-bin/
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+Allow: /assets/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /json_settings/
+
+User-agent: Googlebot-Image
+Allow: /assets/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://winforlifenow-aussie.com/sitemap.xml
+
+# Visit https://winforlifenow-aussie.com for more information
